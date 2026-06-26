@@ -594,9 +594,8 @@ text:
 
 // ===== APP WRAPPER =====
 const App = () => (
-  <Router>
+  <Router basename="/chatbot">
     <AppContent />
   </Router>
 );
-
 export default App;
